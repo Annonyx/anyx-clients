@@ -1,0 +1,47 @@
+{
+  "channel": "beta",
+  "version": "0.11.1-beta.1",
+  "tag": "v0.11.1-beta.1",
+  "publishedAt": "2026-12-19T15:15:50Z",
+  "notes": "Бета-релиз Anyx 0.11.1-beta.1 для Android (APK) и Windows x64 (EXE): единый OTA-канал с проверкой SHA-256 и резервным зеркалом web.anyx.win.",
+  "minSupportedVersion": "0.10.0",
+  "windows": {
+    "x64": {
+      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.1/Anyx_0.11.1-beta.1_x64-setup.exe",
+      "sha256": "6267c0ced45e97b9c3d0cf4acac909b18c0eac9e1ffdde37e62632305006ee52",
+      "sizeBytes": 16935836,
+      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.1/Anyx_0.11.1-beta.1_x64-setup.exe",
+      "fileName": "Anyx_0.11.1-beta.1_x64-setup.exe"
+    }
+  },
+  "android": {
+    "universal": {
+      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.1/Anyx-0.11.1-beta.1-universal.apk",
+      "sha256": "6571523963dc89d17eb9959250adbc47725f608bc6146af5dd91b65e76f1fd89",
+      "sizeBytes": 54679252,
+      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.1/Anyx-0.11.1-beta.1-universal.apk",
+      "fileName": "Anyx-0.11.1-beta.1-universal.apk"
+    },
+    "arm64-v8a": {
+      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.1/Anyx-0.11.1-beta.1-arm64-v8a.apk",
+      "sha256": "779e3dee2995c20e7bbd29fcd19a2cc6d363b280eacc2069982499fda589f851",
+      "sizeBytes": 26248986,
+      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.1/Anyx-0.11.1-beta.1-arm64-v8a.apk",
+      "fileName": "Anyx-0.11.1-beta.1-arm64-v8a.apk"
+    },
+    "armeabi-v7a": {
+      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.1/Anyx-0.11.1-beta.1-armeabi-v7a.apk",
+      "sha256": "8fcae93e883b5660a99d975878900181702e665471d942b1fb2d81fdedb7f094",
+      "sizeBytes": 27479026,
+      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.1/Anyx-0.11.1-beta.1-armeabi-v7a.apk",
+      "fileName": "Anyx-0.11.1-beta.1-armeabi-v7a.apk"
+    },
+    "x86_64": {
+      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.1/Anyx-0.11.1-beta.1-x86_64.apk",
+      "sha256": "cfaea60f52d9e615f02fefe756f6a6090968b8be07e70c2a12a61a5cb3f48b9f",
+      "sizeBytes": 27551914,
+      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.1/Anyx-0.11.1-beta.1-x86_64.apk",
+      "fileName": "Anyx-0.11.1-beta.1-x86_64.apk"
+    }
+  }
+}

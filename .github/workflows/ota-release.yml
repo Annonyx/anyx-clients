@@ -1,0 +1,71 @@
+name: Publish OTA Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g. v0.11.1-beta.1)"
+        required: true
+        type: string
+      prerelease:
+        description: "Mark as pre-release (beta channel)"
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Resolve release metadata
+        id: meta
+        shell: bash
+        run: |
+          TAG="${{ github.event.inputs.tag || github.ref_name }}"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          if [[ "$TAG" == *"-beta"* || "$TAG" == *"-rc"* || "${{ github.event.inputs.prerelease }}" == "true" ]]; then
+            echo "prerelease=true" >> "$GITHUB_OUTPUT"
+            echo "manifest=ota/beta.json" >> "$GITHUB_OUTPUT"
+          else
+            echo "prerelease=false" >> "$GITHUB_OUTPUT"
+            echo "manifest=ota/stable.json" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Create or update GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.meta.outputs.tag }}
+          PRERELEASE: ${{ steps.meta.outputs.prerelease }}
+          MANIFEST: ${{ steps.meta.outputs.manifest }}
+        run: |
+          NOTES_FILE="ota/RELEASE_NOTES.md"
+          if [ ! -f "$NOTES_FILE" ]; then
+            echo "Anyx VPN release $TAG" > "$NOTES_FILE"
+          fi
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release edit "$TAG" --notes-file "$NOTES_FILE"
+          else
+            FLAGS="--title Anyx-$TAG --notes-file $NOTES_FILE"
+            if [ "$PRERELEASE" = "true" ]; then
+              FLAGS="$FLAGS --prerelease"
+            fi
+            gh release create "$TAG" $FLAGS
+          fi
+
+          if [ -f "$MANIFEST" ]; then
+            cp "$MANIFEST" latest.json
+            gh release upload "$TAG" "$MANIFEST" latest.json --clobber
+          fi
+          if [ -f "ota/SHA256SUMS.txt" ]; then
+            gh release upload "$TAG" ota/SHA256SUMS.txt --clobber
+          fi

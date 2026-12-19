@@ -1,0 +1,8 @@
+# Binaries belong in GitHub Releases assets, not Git history
+release-assets/
+*.exe
+*.apk
+*.msi
+*.zip
+.DS_Store
+Thumbs.db
