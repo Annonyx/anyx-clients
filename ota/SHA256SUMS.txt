@@ -1,5 +1,5 @@
-0590e23921b3857aa89f20160e49d8dbdf415590e53bd7f87e17572d306c1262  Anyx_0.11.1-beta.2_x64-setup.exe
-207b81561ad9932d4698e4df5b04eb41e8f9fcc11eb2cadbc4853fdbd5b32cb7  Anyx-0.11.1-beta.2-universal.apk
-e7eefc8a71d35a74059b5daf07a27f6badbb4c91bec48d5e67c0d7e40983b1ce  Anyx-0.11.1-beta.2-arm64-v8a.apk
-88e2e43a5ee9be4e4ad6da1dcdabc8b683153d1fd70e78049b364fd95766b6dc  Anyx-0.11.1-beta.2-armeabi-v7a.apk
-9f45a1d958a0d6eb929d7d78c0942a41f4737eb632f72cc9df5c6a3c0e20ee03  Anyx-0.11.1-beta.2-x86_64.apk
+98fd6102e08c72fc752f5ea41e0627680e214ca38b12b4d85a97827bfa5b3d5d  Anyx_0.11.1-beta.3_x64-setup.exe
+1cbda8a47bc7eb59e26a7dd7fb5d408589164aec596ad1de1d34dde61c100251  Anyx-0.11.1-beta.3-universal.apk
+7b54df716a6b04cdfb13cb7aa62dc993b9b3090104f752aee2625135cc2be2e1  Anyx-0.11.1-beta.3-arm64-v8a.apk
+a9871f4bc5d0e3a7ba0e903823c5599732f0265fe8443cfd96afb90535c28f62  Anyx-0.11.1-beta.3-armeabi-v7a.apk
+c290dedae6cf32dee239ad5249eb78d0c782fb715f5ec8a58f97890b2a1915a7  Anyx-0.11.1-beta.3-x86_64.apk
