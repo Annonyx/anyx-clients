@@ -2,46 +2,46 @@
   "channel": "beta",
   "version": "0.11.1-beta.2",
   "tag": "v0.11.1-beta.2",
-  "publishedAt": "2026-12-25T04:31:14Z",
-  "notes": "Бета-релиз Anyx 0.11.1-beta.2: исправлено зависание/гонка при быстром переключении серверов в режиме TUN (Windows x64) — ожидание удаления адаптера AnyxTun и сериализация connect/disconnect.",
+  "publishedAt": "2026-12-25T05:34:21Z",
+  "notes": "Автоматический beta-релиз Anyx 0.11.1-beta.2 для Android (APK) и Windows x64 (EXE).",
   "minSupportedVersion": "0.10.0",
   "windows": {
     "x64": {
-      "sizeBytes": 16935110,
-      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.2/Anyx_0.11.1-beta.2_x64-setup.exe",
-      "sha256": "1e8daf790703b314d9bbd64c5c4cb9e976f954080810baa2c9e484bf97cfc51b",
       "fileName": "Anyx_0.11.1-beta.2_x64-setup.exe",
-      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.2/Anyx_0.11.1-beta.2_x64-setup.exe"
+      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.2/Anyx_0.11.1-beta.2_x64-setup.exe",
+      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.2/Anyx_0.11.1-beta.2_x64-setup.exe",
+      "sha256": "0590e23921b3857aa89f20160e49d8dbdf415590e53bd7f87e17572d306c1262",
+      "sizeBytes": 13848012
     }
   },
   "android": {
     "universal": {
-      "sizeBytes": 54679252,
-      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.2/Anyx-0.11.1-beta.2-universal.apk",
-      "sha256": "6571523963dc89d17eb9959250adbc47725f608bc6146af5dd91b65e76f1fd89",
       "fileName": "Anyx-0.11.1-beta.2-universal.apk",
-      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.2/Anyx-0.11.1-beta.2-universal.apk"
+      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.2/Anyx-0.11.1-beta.2-universal.apk",
+      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.2/Anyx-0.11.1-beta.2-universal.apk",
+      "sha256": "207b81561ad9932d4698e4df5b04eb41e8f9fcc11eb2cadbc4853fdbd5b32cb7",
+      "sizeBytes": 54677224
     },
     "arm64-v8a": {
-      "sizeBytes": 26248986,
-      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.2/Anyx-0.11.1-beta.2-arm64-v8a.apk",
-      "sha256": "779e3dee2995c20e7bbd29fcd19a2cc6d363b280eacc2069982499fda589f851",
       "fileName": "Anyx-0.11.1-beta.2-arm64-v8a.apk",
-      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.2/Anyx-0.11.1-beta.2-arm64-v8a.apk"
+      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.2/Anyx-0.11.1-beta.2-arm64-v8a.apk",
+      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.2/Anyx-0.11.1-beta.2-arm64-v8a.apk",
+      "sha256": "e7eefc8a71d35a74059b5daf07a27f6badbb4c91bec48d5e67c0d7e40983b1ce",
+      "sizeBytes": 26246878
     },
     "armeabi-v7a": {
-      "sizeBytes": 27479026,
-      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.2/Anyx-0.11.1-beta.2-armeabi-v7a.apk",
-      "sha256": "8fcae93e883b5660a99d975878900181702e665471d942b1fb2d81fdedb7f094",
       "fileName": "Anyx-0.11.1-beta.2-armeabi-v7a.apk",
-      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.2/Anyx-0.11.1-beta.2-armeabi-v7a.apk"
+      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.2/Anyx-0.11.1-beta.2-armeabi-v7a.apk",
+      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.2/Anyx-0.11.1-beta.2-armeabi-v7a.apk",
+      "sha256": "88e2e43a5ee9be4e4ad6da1dcdabc8b683153d1fd70e78049b364fd95766b6dc",
+      "sizeBytes": 27477030
     },
     "x86_64": {
-      "sizeBytes": 27551914,
-      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.2/Anyx-0.11.1-beta.2-x86_64.apk",
-      "sha256": "cfaea60f52d9e615f02fefe756f6a6090968b8be07e70c2a12a61a5cb3f48b9f",
       "fileName": "Anyx-0.11.1-beta.2-x86_64.apk",
-      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.2/Anyx-0.11.1-beta.2-x86_64.apk"
+      "url": "https://github.com/Annonyx/anyx-clients/releases/download/v0.11.1-beta.2/Anyx-0.11.1-beta.2-x86_64.apk",
+      "mirrorUrl": "https://web.anyx.win/ota/v0.11.1-beta.2/Anyx-0.11.1-beta.2-x86_64.apk",
+      "sha256": "9f45a1d958a0d6eb929d7d78c0942a41f4737eb632f72cc9df5c6a3c0e20ee03",
+      "sizeBytes": 27549798
     }
   }
 }
